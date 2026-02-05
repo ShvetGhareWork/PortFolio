@@ -146,7 +146,7 @@ export function SkillsSection() {
           className="w-full"
         >
           <div className="flex justify-center mb-8 overflow-x-auto">
-            <TabsList className="grid h-auto grid-cols-3 grid-rows-2 gap-4 max-w-md mx-auto">
+            <TabsList className="grid h-auto grid-cols-2 sm:grid-cols-3 gap-4 max-w-md mx-auto">
               {skillCategories.map((category) => (
                 <TabsTrigger
                   key={category.id}
@@ -169,7 +169,7 @@ export function SkillsSection() {
                 transition={{ duration: 0.5 }}
               >
                 <Card className="border-0 shadow-lg bg-white dark:bg-gray-800">
-                  <CardContent className="p-6">
+                  <CardContent className="p-4 sm:p-6">
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                       <div>
                         <div className="flex items-center mb-6">
