@@ -106,7 +106,7 @@ export default function ContributionsHeatmap() {
                       onMouseLeave={() => setSelectedDay(null)}
                     >
                       <div
-                        className={`w-3 h-3 rounded-sm ${getLevelColor(day.level)} 
+                        className={`w-2 h-2 sm:w-3 sm:h-3 rounded-sm ${getLevelColor(day.level)}
                           hover:ring-2 hover:ring-purple-500 transition-all cursor-pointer`}
                       />
                       
@@ -138,7 +138,7 @@ export default function ContributionsHeatmap() {
             {[0, 1, 2, 3, 4].map((level) => (
               <div
                 key={level}
-                className={`w-3 h-3 rounded-sm ${getLevelColor(level)}`}
+                className={`w-2 h-2 sm:w-3 sm:h-3 rounded-sm ${getLevelColor(level)}`}
               />
             ))}
             <span className="text-xs text-muted-foreground">More</span>
