@@ -1,0 +1,40 @@
+
+> my-v0-project@0.1.0 dev
+> next dev
+
+⚠ `eslint` configuration in next.config.mjs is no longer supported. See more info here: https://nextjs.org/docs/app/api-reference/cli/next#next-lint-options
+⚠ Invalid next.config.mjs options detected:
+⚠     Unrecognized key(s) in object: 'eslint'
+⚠ See more info here: https://nextjs.org/docs/messages/invalid-next-config
+▲ Next.js 16.1.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.2:3000
+
+✓ Starting...
+✓ Ready in 722ms
+○ Compiling / ...
+ GET / 200 in 6.4s (compile: 6.0s, render: 424ms)
+ GET /sequence/frame_002_delay-0.059s.png 404 in 781ms (compile: 626ms, render: 155ms)
+ GET /sequence/frame_008_delay-0.059s.png 404 in 115ms (compile: 9ms, render: 106ms)
+ GET /sequence/frame_014_delay-0.059s.png 404 in 48ms (compile: 7ms, render: 41ms)
+ GET /sequence/frame_019_delay-0.059s.png 404 in 69ms (compile: 11ms, render: 58ms)
+ GET /sequence/frame_025_delay-0.059s.png 404 in 53ms (compile: 9ms, render: 43ms)
+ GET /sequence/frame_031_delay-0.059s.png 404 in 61ms (compile: 11ms, render: 50ms)
+ GET /sequence/frame_036_delay-0.059s.png 404 in 51ms (compile: 6ms, render: 44ms)
+ GET /sequence/frame_042_delay-0.059s.png 404 in 61ms (compile: 9ms, render: 52ms)
+ GET /sequence/frame_048_delay-0.059s.png 404 in 64ms (compile: 13ms, render: 50ms)
+ GET /sequence/frame_053_delay-0.059s.png 404 in 54ms (compile: 7ms, render: 48ms)
+ GET /sequence/frame_059_delay-0.059s.png 404 in 100ms (compile: 12ms, render: 88ms)
+ GET /sequence/frame_065_delay-0.059s.png 404 in 55ms (compile: 9ms, render: 46ms)
+ GET /sequence/frame_070_delay-0.059s.png 404 in 60ms (compile: 7ms, render: 53ms)
+ GET /sequence/frame_076_delay-0.059s.png 404 in 51ms (compile: 7ms, render: 44ms)
+ GET /sequence/frame_082_delay-0.059s.png 404 in 65ms (compile: 8ms, render: 57ms)
+ GET /sequence/frame_087_delay-0.059s.png 404 in 54ms (compile: 12ms, render: 41ms)
+ GET /sequence/frame_093_delay-0.059s.png 404 in 61ms (compile: 8ms, render: 54ms)
+ GET /sequence/frame_099_delay-0.059s.png 404 in 53ms (compile: 9ms, render: 44ms)
+ GET /sequence/frame_104_delay-0.059s.png 404 in 42ms (compile: 7ms, render: 35ms)
+ GET /sequence/frame_110_delay-0.059s.png 404 in 46ms (compile: 7ms, render: 39ms)
+ GET /sequence/frame_116_delay-0.059s.png 404 in 42ms (compile: 8ms, render: 34ms)
+ GET /sequence/frame_121_delay-0.059s.png 404 in 55ms (compile: 8ms, render: 46ms)
+ GET /sequence/frame_127_delay-0.059s.png 404 in 51ms (compile: 5ms, render: 45ms)
+ GET /sequence/frame_133_delay-0.059s.png 404 in 59ms (compile: 9ms, render: 50ms)
