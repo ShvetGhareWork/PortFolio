@@ -520,12 +520,14 @@ html {
   box-shadow: 0 0 20px hsla(320 100% 60% / 0.5), 0 4px 12px hsla(0 0% 0% / 0.3);
 }
 
-.anime nav a {
+.anime nav a,
+.anime nav button {
   color: hsl(300 100% 90%) !important;
   text-shadow: 0 0 10px hsla(320 100% 60% / 0.5);
 }
 
-.anime nav a:hover {
+.anime nav a:hover,
+.anime nav button:hover {
   color: hsl(320 100% 70%) !important;
   text-shadow: 0 0 15px hsla(320 100% 60% / 0.8);
 }
@@ -537,12 +539,14 @@ html {
   box-shadow: 0 4px 0 hsl(0 0% 5%);
 }
 
-.manga nav a {
+.manga nav a,
+.manga nav button {
   color: hsl(0 0% 10%) !important;
   font-weight: 700;
 }
 
-.manga nav a:hover {
+.manga nav a:hover,
+.manga nav button:hover {
   color: hsl(0 0% 30%) !important;
 }
 
@@ -554,11 +558,13 @@ html {
   box-shadow: 0 2px 8px hsla(0 0% 0% / 0.05);
 }
 
-.recruiter nav a {
+.recruiter nav a,
+.recruiter nav button {
   color: hsl(220 15% 25%) !important;
 }
 
-.recruiter nav a:hover {
+.recruiter nav a:hover,
+.recruiter nav button:hover {
   color: hsl(220 15% 40%) !important;
 }
 
@@ -569,7 +575,8 @@ html {
   box-shadow: 0 0 15px hsla(180 100% 50% / 0.3), 0 4px 12px hsla(0 0% 0% / 0.5);
 }
 
-.cyber nav a {
+.cyber nav a,
+.cyber nav button {
   color: hsl(180 100% 80%) !important;
   text-shadow: 0 0 10px hsla(180 100% 50% / 0.5);
   font-family: 'Orbitron', monospace;
@@ -577,7 +584,8 @@ html {
   letter-spacing: 0.05em;
 }
 
-.cyber nav a:hover {
+.cyber nav a:hover,
+.cyber nav button:hover {
   color: hsl(180 100% 50%) !important;
   text-shadow: 0 0 15px hsla(180 100% 50% / 0.8);
 }

@@ -44,8 +44,8 @@ export function Navigation() {
       initial={{ y: -100 }}
       animate={{ y: 0 }}
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        scrolled
-          ? "bg-white/80 dark:bg-gray-950/80 backdrop-blur-md border-b border-gray-200 dark:border-gray-800"
+        scrolled || isOpen
+          ? "bg-background/80 backdrop-blur-md border-b border-border"
           : "bg-transparent"
       }`}
     >
@@ -66,7 +66,7 @@ export function Navigation() {
                 onClick={() => scrollToSection(item.href)}
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
-                className="text-gray-700 dark:text-gray-300 hover:text-purple-600 dark:hover:text-purple-400 transition-colors duration-200 text-sm font-medium"
+                className="text-foreground/80 hover:text-primary transition-colors duration-200 text-sm font-medium"
               >
                 {item.name}
               </motion.button>
@@ -102,7 +102,7 @@ export function Navigation() {
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
-            className="lg:hidden bg-white/95 dark:bg-gray-950/95 backdrop-blur-md border-b border-gray-200 dark:border-gray-800"
+            className="lg:hidden bg-background/95 backdrop-blur-md border-b border-border max-h-[calc(100vh-4rem)] overflow-y-auto"
           >
             <div className="px-4 py-4 space-y-4">
               {navItems.map((item) => (
@@ -110,7 +110,7 @@ export function Navigation() {
                   key={item.name}
                   onClick={() => scrollToSection(item.href)}
                   whileHover={{ x: 10 }}
-                  className="block w-full text-left text-gray-700 dark:text-gray-300 hover:text-purple-600 dark:hover:text-purple-400 transition-colors duration-200"
+                  className="block w-full text-left text-foreground/80 hover:text-primary transition-colors duration-200"
                 >
                   {item.name}
                 </motion.button>
