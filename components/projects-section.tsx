@@ -45,19 +45,19 @@ image: "https://images.unsplash.com/photo-1502877338535-766e1452684a?w=1600&q=80
   },
   {
     id: 3,
-    title: "AI-Enhanced E-Commerce Platform",
+    title: "LuxeVault-Ecommerce",
     description:
-      "A full-stack e-commerce platform powered by AI for intelligent recommendations, smart search, and fraud detection.",
+      "Developed a production-ready MERN stack e-commerce platform with Redux and secure Razorpay payment integration. Leveraged Google Gemini API to engineer 8 AI modules, including personalized recommendations, smart search ranking.",
     image:
       "https://images.pexels.com/photos/3183197/pexels-photo-3183197.jpeg", // ecommerce analytics/dashboard
-    tags: ["React", "Node.js", "MongoDB", "Razorpay", "AI/ML"],
+    tags: ["React", "Node.js", "MongoDB", "Redux", "Razorpay", "Gemini API"],
     category: "Full-Stack",
     github: "https://github.com/ShvetGhareWork/AI-Enhanced-E-Commerce-Platform",
     live: "https://ai-enhanced-e-commerce-platform.vercel.app/",
     impact: {
-      metric: "8 AI Algorithms",
-      description: "Optimized search and fraud detection",
-      performance: "95+ Lighthouse Score",
+      metric: "8 AI Modules",
+      description: "Personalized recommendations & smart search",
+      performance: "Production Ready",
     },
   },
   {
